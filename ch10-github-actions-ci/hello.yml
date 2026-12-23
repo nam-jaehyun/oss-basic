@@ -1,0 +1,14 @@
+name: Hello
+
+on: push
+permissions: {}
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print hello
+        run: echo "Hello GitHub Actions"
+      - name: Show runner
+        run: |
+          uname -s
+          python3 --version

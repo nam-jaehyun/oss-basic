@@ -1,0 +1,6 @@
+**
+!requirements.txt
+!pytest.ini
+!src/memo.py
+!tests/test_memo.py
+!LICENSE
